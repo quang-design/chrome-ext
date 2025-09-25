@@ -1,8 +1,15 @@
 {
   "manifest_version": 3,
-  "name": "Red Border (In-page Toggle)",
-  "version": "0.1.0",
-  "description": "Adds a floating toggle button on every page.",
+  "name": "Red Border (Persistent Toggle)",
+  "version": "0.4.0",
+  "permissions": ["storage"],
+  "background": { "service_worker": "background.js" },
+  "commands": {
+    "toggle-borders": {
+      "suggested_key": { "default": "Ctrl+Shift+Y", "mac": "Command+Shift+Y" },
+      "description": "Toggle red borders"
+    }
+  },
   "content_scripts": [
     {
       "matches": ["<all_urls>"],
