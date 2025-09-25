@@ -4,7 +4,7 @@ const KEY = "rbOn";
 (() => {
   const style = document.createElement("style");
   style.id = "__rb_style";
-  style.textContent = `html.__rb_on * { outline: 2px solid red !important; }`;
+  style.textContent = `html.__rb_on * { outline: 1px solid red !important; }`;
   document.documentElement.appendChild(style);
 })();
 
